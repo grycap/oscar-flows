@@ -18,3 +18,4 @@ node-red-contrib-play-audio
 node-red-contrib-zip
 node-red-contrib-spreadsheet-in
 node-red-contrib-image-group-visualization
+flowfuse/nr-assistant
