@@ -16,4 +16,4 @@ RUN apk cache clean --force
 RUN npm cache clean --force
 
 # Disable npm bin-links to avoid issues with symlinks using MinIO
-RUN npm config set bin-links false --global
+ENV npm_config_bin_links=false
